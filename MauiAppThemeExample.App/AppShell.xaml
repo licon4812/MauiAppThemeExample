@@ -1,0 +1,13 @@
+<Shell
+    x:Class="MauiAppThemeExample.App.AppShell"
+    xmlns:local="clr-namespace:MauiAppThemeExample.App"
+    Title="MauiAppThemeExample.App">
+
+    <FlyoutItem Title="Home">
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+    </FlyoutItem>
+
+</Shell>

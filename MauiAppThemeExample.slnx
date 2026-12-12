@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MauiAppThemeExample.App/MauiAppThemeExample.App.csproj" Id="f88f085d-0580-443d-b21f-5296a9fd4fd8">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="MauiAppThemeExample.Dotnet10/MauiAppThemeExample.Dotnet10.csproj" Id="a2e24bf9-6376-45bb-b398-29ff2a58b343" />
+</Solution>
